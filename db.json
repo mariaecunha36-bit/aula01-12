@@ -1,0 +1,269 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nome": "João",
+      "email": "joao@email.com",
+      "senha": "2João5"
+    },
+    {
+      "id": "2",
+      "nome": "Maria",
+      "email": "maria@email.com",
+      "senha": "Maria30"
+    },
+    {
+      "id": "OTh1_mZTxYM",
+      "nome": "Kauã Almeida Pinheiro",
+      "email": "kaua.a.pinheiro@aluno.senai.br",
+      "senha": "12345"
+    },
+    {
+      "id": "Z0FN22atXEM",
+      "nome": "Maria Eduarda Sara Brandao Cunha",
+      "email": "maria.e.cunha36@aluno.senai.br",
+      "senha": "asjhdadhadjadjd"
+    },
+    {
+      "id": "HiqOhMI7eHM",
+      "nome": "Maria Eduarda Sara Brandao Cunha",
+      "email": "maria.e.cunha36@aluno.senai.br",
+      "senha": "157"
+    },
+    {
+      "id": "fj50lwkkA7I",
+      "nome": "Maria Eduarda Sara Brandao Cunha",
+      "email": "maria.e.cunha36@aluno.senai.br",
+      "senha": "1329"
+    },
+    {
+      "id": "fjm9ZFMlmjw",
+      "nome": "Maria Eduarda Sara Brandao Cunha",
+      "email": "maria.e.cunha36@aluno.senai.br",
+      "senha": "12345"
+    },
+    {
+      "id": "kRV-nb424Bg",
+      "nome": "fernanda",
+      "email": "fernandachata@email.com",
+      "senha": "fernandachatona123"
+    },
+    {
+      "id": "TbxOn2VJ0y4",
+      "nome": "fer",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "HNmvoeDycxQ",
+      "nome": "Fernada",
+      "email": "fernandachata@email.com",
+      "senha": "fernandachatona123"
+    },
+    {
+      "id": "Wlt9DT8-JDc",
+      "nome": "Maria Eduarda Sara Brandao Cunha",
+      "email": "maria.e.cunha36@aluno.senai.br",
+      "senha": ""
+    },
+    {
+      "id": "NCGKlhv6Mrg",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "GZnJx6R81so",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "5V8zx8jisAM",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "t17xkNK05K8",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "YYcwurlPKxc",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "kLU66JK6KvI",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "h-i6tMIaBY4",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "p0V-prUF5WM",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "qH2JSq_Vn6k",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "_1CG5U4zjCw",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "eaM6zTeEuW8",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "jJO-Awwg8TQ",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "47N1U0-FCP8",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "1OXNhmj6_H0",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "zMMfoCG8OVE",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "4U3En1iKQ4E",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "Na8WBkaEOCM",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "LOEsjAYw57w",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "E6ososkr_qQ",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "2wJILkXWND4",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "WFz9Tj_VYWc",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "fcQ1lVWD9B4",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "ZsHWn_CpAbs",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "6AASLzNrgIA",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "M8oAHBLEad0",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "nohMaUgHryA",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "hZb_cZYONsM",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "8ihm21dGewY",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "GUikuGH9ON4",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "0Doc47BXV1I",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "I1BBe8ttjEA",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "ABr8SWCVZC8",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "uPOpiGjnuog",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
